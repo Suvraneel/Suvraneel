@@ -77,7 +77,7 @@
 <!--START_SECTION:activity-->
 | | Activity | Repository | When |
 | :-: | :-- | :-- | --: |
-| <img src="assets/brand/icons/push.svg" width="16" height="16" alt="push"> | Pushed 1 commit to `main` | [Suvraneel/LeetCode](https://github.com/Suvraneel/LeetCode) | 31 Dec |
+| <img src="assets/brand/icons/push.svg" width="16" height="16" alt="push"> | Pushed to `main` | [Suvraneel/LeetCode](https://github.com/Suvraneel/LeetCode) | 31 Dec |
 | <img src="assets/brand/icons/pr.svg" width="16" height="16" alt="pull request"> | Opened PR [#50 Give every project its own page at /projects/&lt;id&gt; with Software…](https://github.com/Suvraneel/Suvraneel.github.io/pull/50) | [Suvraneel/Suvraneel.github.io](https://github.com/Suvraneel/Suvraneel.github.io) | 1 Jan |
 | <img src="assets/brand/icons/push.svg" width="16" height="16" alt="push"> | Pushed 29 commits to `claude/suvraneel-mobile-experie…` | [Suvraneel/Suvraneel.github.io](https://github.com/Suvraneel/Suvraneel.github.io) | 1 Jan |
 | <img src="assets/brand/icons/merge.svg" width="16" height="16" alt="pull request"> | Merged PR [#49 Person JSON-LD in the head with every profile as sameAs; Linked…](https://github.com/Suvraneel/Suvraneel.github.io/pull/49) | [Suvraneel/Suvraneel.github.io](https://github.com/Suvraneel/Suvraneel.github.io) | 1 Jan |
